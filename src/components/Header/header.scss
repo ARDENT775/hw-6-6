@@ -1,0 +1,76 @@
+.header {
+    background: #1e1e1e;
+    padding: 18px 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+
+    a {
+        color: #fff;
+        text-decoration: none;
+        transition: 0.3s;
+    }
+
+    &-container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    &-logo {
+        font-size: 34px;
+        font-weight: 700;
+        letter-spacing: 2px;
+
+        span {
+            color: #000296;
+        }
+
+        a:hover {
+            color: #000296;
+        }
+    }
+
+    &-nav {
+        display: flex;
+        align-items: center;
+        column-gap: 24px;
+
+        a {
+            font-size: 18px;
+            padding: 6px 10px;
+            border-radius: 6px;
+        }
+
+        a:hover {
+            background: #000296;
+            color: white;
+        }
+    }
+
+    .cart-btn {
+        position: relative;
+        background: #000296;
+        padding: 8px 16px;
+        border-radius: 8px;
+        font-weight: 600;
+    }
+
+    .cart-btn:hover {
+        background: #000296;
+    }
+
+    .cart-count {
+        position: absolute;
+        top: -8px;
+        right: -8px;
+        background: #ff3b3b;
+        color: white;
+        font-size: 12px;
+        font-weight: 700;
+        width: 20px;
+        height: 20px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}

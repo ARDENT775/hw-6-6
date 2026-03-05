@@ -1,0 +1,30 @@
+.category-title{
+  text-align: center;
+  margin: 20px 0;
+  font-size: 32px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.category-link{
+  text-decoration: none;
+  color: #111;
+  position: relative;
+  padding-bottom: 5px;
+}
+
+.category-link::after{
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background: #000296;
+  transition: 0.3s;
+  transform: translateX(-50%);
+}
+
+.category-link:hover::after{
+  width: 100%;
+}
